@@ -43,6 +43,6 @@ Choose the heatmap color to display.
 ### Heatmap opacity
 Specify the opacity level of the heatmap. Lower percentages allow the background to show through the overlay
 
-## Max zoom level
+### Max zoom level
 Specify the zoom level where the heatmap disappears. Strava only gives imagery up to z15, so anything above z20 gets blurry, but if you want to zoom in closer to trace paths, you can increase this as needed.
 
