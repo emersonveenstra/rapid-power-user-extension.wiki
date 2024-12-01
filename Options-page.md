@@ -1,7 +1,5 @@
 Below is an explanation of all the options listed in the options page
 
-> Note: this is only for the 0.4 version of the extension, not the currently released one
-
 ## Rapid options
 
 ### Use canary version
