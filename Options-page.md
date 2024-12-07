@@ -5,6 +5,17 @@ Below is an explanation of all the options listed in the options page
 ### Use canary version
 Use the canary build of Rapid (auto-built from the `main` branch) instead of the normal Rapid editor
 
+### Use WebGPU Renderer (canary only)
+Use Pixi's WebGPU renderer instead of WebGL (not all browsers support this, see https://caniuse.com/webgpu for browser support details)
+
+### Update options dynamically
+Set all Rapid options below this to update dynamically when changing the settings in Rapid, allowing Rapid to open with the same settings as the last time you used it.
+
+> Note: Only the parameters that are available options, or are listed in the Other params option, will be updated.
+
+> Caution: If you open Rapid directly (for example by clicking a direct link to rapideditor.org) when this option is enabled, it will update your options to any options set in that link. Also, if multiple Rapid tabs are open, options are not synced between them.
+
+
 ### Enable poweruser mode
 Enable Rapid's Poweruser mode, which allows loading custom datasets and other advanced features
 
@@ -21,11 +32,15 @@ Note that you don't need to add `fbRoads` or `msBuildings` to this list, they ar
 
 Also, if you're adding experimental datasets, you may need to enable poweruser mode to see them
 
-### Default background layer
+### Background layer
 Specify the default background layer. Usually Bing is the best, but if you're usually working in an area where there's a better option, you can override that here
 
 ### Disable features
 Comma-separated list of feature IDs to disable on initial load. To find the list, go into the editor and disable the ones you want, then copy the values after `disable_features` in the URL query string and paste it into this box. 
+
+### Other params
+Ampersand-separated list of other parameters to add to the initial load (for example: `validationDisable=crossing_ways/highway*,crossing_ways/tunnel*&locale=es_ES`)
+If Update options dynamically is enabled, any parameters specified here will be dynamically updated as well.
 
 
 ## Strava heatmap options
@@ -36,7 +51,7 @@ Toggle to enable Strava. Disabling this will remove the Strava options from the 
 ### Heatmap color
 Choose the heatmap color to display. 
 
-> Note that the names of the heatmap colors are the names that Strava gives them, which for some reason don't always match reality.
+> Note that the names of the heatmap colors are the names that Strava gives them, which sometimes are not the actual colors of the overlay.
 
 ### Heatmap opacity
 Specify the opacity level of the heatmap. Lower percentages allow the background to show through the overlay
