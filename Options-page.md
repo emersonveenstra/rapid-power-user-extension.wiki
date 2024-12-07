@@ -6,7 +6,7 @@ Below is an explanation of all the options listed in the options page
 Use the canary build of Rapid (auto-built from the `main` branch) instead of the normal Rapid editor
 
 ### Use WebGPU Renderer (canary only)
-Use Pixi's WebGPU renderer instead of WebGL (not all browsers support this, see https://caniuse.com/webgpu for browser support details)
+Use Pixi's WebGPU renderer instead of WebGL (only available in canary, and not all browsers support this, see https://caniuse.com/webgpu for browser support details)
 
 ### Update options dynamically
 Set all Rapid options below this to update dynamically when changing the settings in Rapid, allowing Rapid to open with the same settings as the last time you used it.
