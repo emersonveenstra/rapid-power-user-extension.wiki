@@ -53,7 +53,7 @@ Toggle to enable Strava. Disabling this will remove the Strava options from the 
 ### Heatmap color
 Choose the heatmap color to display. 
 
-> Note that the names of the heatmap colors are the names that Strava gives them, which sometimes are not the actual colors of the overlay.
+> Note: the names of the heatmap colors are the names that Strava gives them, which sometimes are not the actual colors of the overlay.
 
 ### Heatmap opacity
 Specify the opacity level of the heatmap. Lower percentages allow the background to show through the overlay
