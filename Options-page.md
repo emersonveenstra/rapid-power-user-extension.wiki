@@ -9,6 +9,9 @@ Use the canary build of Rapid (auto-built from the `main` branch) instead of the
 ### Use WebGPU Renderer (canary only)
 Use Pixi's WebGPU renderer instead of WebGL (only available in canary, and not all browsers support this, see https://caniuse.com/webgpu for browser support details)
 
+### Enable poweruser mode
+Enable Rapid's Poweruser mode, which allows loading custom datasets and other advanced features
+
 ### Update options dynamically
 Set all Rapid options below this to update dynamically when changing the settings in Rapid, allowing Rapid to open with the same settings as the last time you used it.
 
@@ -16,9 +19,6 @@ Set all Rapid options below this to update dynamically when changing the setting
 
 > Caution: If you open Rapid directly (for example by clicking a direct link to rapideditor.org) when this option is enabled, it will update your options to any options set in that link. Also, if multiple Rapid tabs are open, options are not synced between them.
 
-
-### Enable poweruser mode
-Enable Rapid's Poweruser mode, which allows loading custom datasets and other advanced features
 
 ### Show AI buildings
 Show the overlay for Microsoft's AI Buildings
