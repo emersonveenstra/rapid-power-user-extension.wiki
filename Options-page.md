@@ -1,6 +1,7 @@
 Below is an explanation of all the options listed in the options page
 
 ## Rapid options
+All these options will take effect the next time the editor is opened.
 
 ### Use canary version
 Use the canary build of Rapid (auto-built from the `main` branch) instead of the normal Rapid editor
@@ -44,6 +45,7 @@ If Update options dynamically is enabled, any parameters specified here will be 
 
 
 ## Strava heatmap options
+All these options will take effect on editor reload
 
 ### Enable Strava
 Toggle to enable Strava. Disabling this will remove the Strava options from the overlay menus and won't warn you if you aren't logged in
