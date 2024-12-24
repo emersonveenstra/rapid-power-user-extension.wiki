@@ -6,8 +6,8 @@ All these options will take effect the next time the editor is opened.
 ### Use canary version
 Use the canary build of Rapid (auto-built from the `main` branch) instead of the normal Rapid editor
 
-### Use WebGPU Renderer (canary only)
-Use Pixi's WebGPU renderer instead of WebGL (only available in canary, and not all browsers support this, see https://caniuse.com/webgpu for browser support details)
+### Use WebGPU Renderer
+Use Pixi's WebGPU renderer instead of WebGL (not all browsers support this, see https://caniuse.com/webgpu for browser support details)
 
 ### Enable poweruser mode
 Enable Rapid's Poweruser mode, which allows loading custom datasets and other advanced features
